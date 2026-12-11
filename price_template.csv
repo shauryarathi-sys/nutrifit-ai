@@ -1,0 +1,101 @@
+food_name_org,used_in_n_rows,price_inr_per_kg,price_source,price_date
+Salt,833,25.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Water, distilled",555,0.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Oil, sunflower",471,160.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Onion, big (Allium cepa)",326,40.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Chilli powder,318,300.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Butter, unsalted",287,550.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Pepper, black (Piper nigrum)",283,900.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Sugar, white",278,48.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Milk, whole, Cow",246,60.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Ginger, fresh (Zingiber officinale)",233,150.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Chillies, green - all varieties (Capsicum annum)",229,80.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Wheat flour, refined (Triticum aestivum)",224,50.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Garlic, small clove (Allium sativum)",209,250.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Egg, poultry, whole, raw",197,130.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Garam masala,187,800.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Cumin seeds (Cuminum cyminum),183,600.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Tomato, ripe, hybrid (Solanum lycopersicum)",180,40.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Coriander leaves (Coriandrum sativum),174,100.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Sugar, icing",167,80.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Turmeric powder (Curcuma domestica),159,200.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Yogurt, whole milk, plain",119,70.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Ghee, butter",113,700.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Bread, white, average",107,60.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Potato, brown skin, big (Solanum tuberosum)",99,35.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Carrot, orange (Daucus carota)",94,55.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Cream, fresh, single",89,250.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Cloves (Syzygium aromaticum),81,1500.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Cinnamon, ground",80,700.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Baking powder,80,400.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Lemons, flesh only, raw, weighed with peel and pips",76,100.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Vanilla extract,76,6000.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Flour, corn",75,90.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Coriander seeds (Coriandrum sativum),74,200.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Lemon, juice (Citrus limon)",72,100.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Cardamom, green (Elettaria cardamomum)",70,2500.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Cheese, processed, plain",68,500.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Peas, fresh (Pisum sativum)",66,100.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Bay leaf, dried",64,400.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Mustard seeds (Brassica nigra),63,150.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Rice, parboiled, milled (Oryza sativa )",57,70.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Almond (Prunus amygdalus),57,900.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Flour, gram",56,90.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Curry leaves (Murraya koenigii),55,150.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Chillies, red (Capsicum annum)",52,250.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Asafoetida (Ferula assa-foetida),52,3000.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Spinach (Spinacia oleracea),51,50.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Wheat flour, atta (Triticum aestivum)",50,50.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Cardamom, black (Elettaria cardamomum)",50,2500.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Paneer,47,380.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Black gram, dal (Phaseolus mungo)",46,130.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Vinegar,44,100.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"SIVA'S, AMHUR POWDER (DRY MANGO POWDER)",43,450.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Bengal gram, dal (Cicer arietinum)",43,90.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Mustard powder,40,150.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Ground nut (Arachis hypogea),40,130.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Capsicum, green (Capsicum annuum)",38,70.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Chicken, poultry, breast, skinless",37,300.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Wheat, semolina (Triticum aestivum)",36,55.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Mint leaves (Mentha spicata ),35,100.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Jaggery, cane (Saccharum officinarum)",35,70.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Gelatine,35,1200.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Cashew nut (Anacardium occidentale),34,900.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Ginger, ground",34,600.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Cabbage, green (Brassica oleracea var. capitata f. alba)",33,35.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+AJWAIN SEED WHOLE ORGANIC SPICES,32,350.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Cocoa powder,31,800.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Parsley (Petroselinum crispum),31,300.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Apple, big (Malus domestica)",29,180.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Cucumber, green, elongate (Cucumis sativus)",27,40.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Raisins, dried, black (Vitis vinifera)",27,400.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Green gram, dal (Vigna radiata)",27,120.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Button mushroom, fresh (Agaricus sp.)",26,250.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Coconut, kernel, fresh (Cocos nucifera)",26,100.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"French beans, hybrid (Phaseolus vulgaris)",26,80.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Oil, olive",26,900.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Cherries, glace",26,700.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Cream, fresh, whipping",26,250.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Mayonnaise, standard, retail",25,250.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Spring onions, bulbs and tops, raw",25,40.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Stock cubes, vegetable",25,600.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Lamb, mince, raw",24,800.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Cauliflower (Brassica oleracea var. botrytis),24,50.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Coconut, kernal, dry (Cocos nucifera)",24,300.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Lettuce (Lactuca sativa),23,120.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Tomato sauce, homemade",23,40.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Pistachio nuts (Pistacla vera),23,1800.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Pineapple (Ananas comosus),22,80.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Nutmeg (Myristica fragrans),22,2500.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Pasta, white, dried, raw",22,130.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Fenugreek leaves (Trigonella foenum graecum),22,70.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Bicarbonate of soda,22,150.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Fennel seeds,22,400.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Orange, pulp (Citrus aurantium)",21,100.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Fenugreek seeds (Trigonella foenum graecum),20,150.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Egg, poultry, yolk, raw",20,130.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Tamarind, pulp (Tamarindus indica)",19,200.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Cherries, red (Prunus cerasus)",19,800.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Saffron,19,300000.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+Chilli sauce,18,200.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
+"Egg, poultry, white, raw",18,130.0,ESTIMATE - verify against BigBasket/Blinkit,2026-12
